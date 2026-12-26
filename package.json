@@ -1,31 +1,24 @@
 {
   "name": "kkiapay-nodejs-sdk",
-  "version": "1.0.0",
-  "description": "",
+  "version": "1.1.0",
+  "description": "kkiapay Node.js SDK",
   "main": "index.js",
+  "files": [
+    "index.js",
+    "lib"
+  ],
   "scripts": {
     "start": "node sample",
-    "smart": "babel-node app.js",
-    "build": "webpack --config webpack.config.js",
     "test": "jest ./tests"
   },
-  "keywords": [],
-  "author": "",
+  "engines": {
+    "node": ">=18"
+  },
   "license": "ISC",
   "dependencies": {
-    "@babel/core": "^7.3.4",
-    "axios": "^1.13.2",
-    "babel-cli": "^6.26.0",
-    "babel-polyfill": "^6.26.0",
-    "babel-preset-env": "^0.0.0",
-    "dotenv": "^8.0.0",
-    "loadash": "^1.0.0",
-    "terser-webpack-plugin": "^5.3.14",
-    "webpack": "^5.102.1",
-    "webpack-cli": "^6.0.1"
+    "axios": "^1.23.0"
   },
   "devDependencies": {
-    "@babel/preset-env": "^7.3.4",
-    "uglifyjs-webpack-plugin": "^1.1.2"
+    "jest": "^30.5.2"
   }
 }
